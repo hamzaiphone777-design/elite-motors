@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELITE MOTORS | Luxury Cars</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">ELITE<span> MOTORS</span></a>
+        <nav>
+            <a href="services.html">Services</a>
+                    <a href="financing.html">Financing</a>
+                    <a href="test-drive.html">Test Drive</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="team.html">Our Team</a>
+                    <a href="testimonials.html">Testimonials</a>
+                    <a href="faq.html">FAQ</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p>WELCOME TO ELITE MOTORS</p>
+            <h1>DRIVE YOUR<br><span>DREAMS.</span></h1>
+            <p>Discover the world's finest luxury automobiles.</p>
+            <a href="#cars" class="btn">EXPLORE CARS</a>
+        </div>
+
+        <aside class="car-details" id="carDetails" aria-live="polite">
+            <button class="close-details" id="closeDetails" type="button" aria-label="Close details">×</button>
+            <p class="tag">SELECTED CAR</p>
+            <h2 id="dName"></h2>
+            <p class="d-type" id="dType"></p>
+            <ul class="specs">
+                <li><span>Engine</span><strong id="dEngine"></strong></li>
+                <li><span>Power</span><strong id="dPower"></strong></li>
+                <li><span>0–100 km/h</span><strong id="dAccel"></strong></li>
+                <li><span>Top Speed</span><strong id="dTop"></strong></li>
+            </ul>
+            <a href="test-drive.html" class="btn">BOOK A TEST DRIVE</a>
+        </aside>
+    </section>
+
+    <section class="cars" id="cars">
+        <h2>FEATURED <span>CARS</span></h2>
+
+        <div class="car-container">
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=900" alt="Porsche" class="car-img" data-name="Porsche 911" data-type="Luxury Sports Car" data-engine="3.0L Twin-Turbo Flat-6" data-power="379 hp" data-accel="4.2 s" data-top="293 km/h" data-bg="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1800">
+                <h3>Porsche 911</h3>
+                <p>Luxury Sports Car</p>
+                <a href="#contact">Discover More →</a>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=900" alt="BMW" class="car-img" data-name="BMW M4" data-type="Performance & Elegance" data-engine="3.0L Twin-Turbo Inline-6" data-power="473 hp" data-accel="3.9 s" data-top="250 km/h" data-bg="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=1800">
+                <h3>BMW M4</h3>
+                <p>Performance & Elegance</p>
+                <a href="#contact">Discover More →</a>
+            </div>
+
+            <div class="car-card">
+                <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=900" alt="Mercedes" class="car-img" data-name="Mercedes-Benz" data-type="Ultimate Luxury" data-engine="4.0L Twin-Turbo V8" data-power="577 hp" data-accel="3.6 s" data-top="250 km/h" data-bg="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=1800">
+                <h3>Mercedes-Benz</h3>
+                <p>Ultimate Luxury</p>
+                <a href="#contact">Discover More →</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>ABOUT ELITE MOTORS</h2>
+        <p>Experience luxury, performance and excellence.
+           Find the perfect car that matches your lifestyle.</p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>CONTACT US</h2>
+        <p>Ready to find your dream car?</p>
+        <a href="mailto:info@elitemotors.com" class="btn">GET IN TOUCH</a>
+    </section>
+
+    <footer>
+        <p>© 2026 ELITE MOTORS. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
